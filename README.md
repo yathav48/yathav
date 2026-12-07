@@ -42,7 +42,7 @@ I enjoy solving real-world engineering problems, learning new technologies, and 
 
 ## 🚀 Featured Projects
 
-### 1. Kongu Elite Matrimony
+### 1. Matrimony
 A production mobile application that I have contributed to building and maintaining.
 
 - Flutter and Dart
@@ -87,8 +87,8 @@ A Flutter application project.
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/yathav48
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/yathav-r-b2b0b3393/
+- Email: yathav4888@gmail.com
 
 ---
 
